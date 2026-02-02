@@ -1,0 +1,3 @@
+Build path: C:/Users/wwwdu/Desktop/Проекты Юнити/Tetris/7
+Build number: 15
+PluginYG version: 2.005

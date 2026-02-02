@@ -1,0 +1,16 @@
+{
+    "intExample": 5,
+    "strExample": "Hello!",
+    "boolExample": [
+        false,
+        false,
+        false,
+        false
+    ],
+    "idSave": 47,
+    "isTutorialCheckMark": false,
+    "Score": 28,
+    "volumeMusic": 0.007000000216066837,
+    "volumeSfx": 0.5,
+    "maxScoreCurrent": 28
+}
